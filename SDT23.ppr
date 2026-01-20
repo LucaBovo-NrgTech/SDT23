@@ -1,0 +1,127 @@
+[Config]
+Compilator.SaveAll=0
+Compilator.Capture=0
+Compilator.CompileOnBackground=0
+Compilator.ProgSaveAll=0
+Compilator.ProgRunSelection=0
+Compilator.LogType=0
+Compilator.LogEncoding=0
+DefaultCP=0
+LogtoEnd=1
+DontOpen=0
+AbsolutePath=0
+FileFormat=0
+ProjectFilesOnly=0
+[Project tree]
+SDT23
+	+Inc
+		Inc\UtilityFunctions.h
+		Inc\uart.h
+		Inc\SoftTimer.h
+		Inc\Scheduler.h
+		Inc\PWM_uscita.h
+		Inc\Memory_Map.h
+		Inc\main.h
+		Inc\Logging.h
+		Inc\LIS3DH.h
+		Inc\Init_procedure.h
+		Inc\I2c_memory.h
+		Inc\Flash.h
+		Inc\FFTLib.h
+		Inc\FFT_Constant.h
+		Inc\FFT.h
+		Inc\Dig_IO.h
+		Inc\DComp_func.h
+		Inc\crc.h
+		Inc\Aux_functions.h
+		Inc\app_execute.h
+		Inc\AccMeas_func.h
+	+Sources
+		Src\UtilityFunctions.c
+		Src\uart.c
+		Src\STNH3MComControl_func.c
+		Src\SoftTimer.c
+		Src\Scheduler.c
+		Src\PWM_uscita.c
+		Src\main.c.old
+		Src\Logging.c
+		Src\LIS3DH.c
+		Src\InitProcedure_func.c
+		Src\I2c_memory.c
+		Src\FFTLib.c
+		Src\FFT.c
+		Src\ExternVar.c
+		Src\Dig_IO.c
+		Src\DComp_func.c
+		Src\crc.c
+		Src\Aux_functions.c
+		Src\app_execute.c
+		Src\AccMeas_func.c
+[Open project files]
+0=Core\Src\main.c
+1=Src\app_execute.c
+2=Src\InitProcedure_func.c
+3=Src\Scheduler.c
+4=Src\FFT.c
+5=Src\DComp_func.c
+6=Inc\Dig_IO.h
+7=Src\Dig_IO.c
+8=Inc\Memory_Map.h
+9=Src\AccMeas_func.c
+10=Inc\main.h
+11=Src\ExternVar.c
+12=Src\LIS3DH.c
+13=Inc\AccMeas_func.h
+14=Src\STNH3MComControl_func.c
+15=Src\uart.c
+[Selected Project Files]
+Main=
+Selected=Src\FFT.c
+[Core\Src\main.c]
+TopLine=117
+Caret=1,1
+[Src\app_execute.c]
+TopLine=1
+Caret=11,9
+[Src\InitProcedure_func.c]
+TopLine=26
+Caret=6,42
+[Src\Scheduler.c]
+TopLine=59
+Caret=23,77
+[Src\FFT.c]
+TopLine=112
+Caret=3,134
+[Src\DComp_func.c]
+TopLine=1
+Caret=24,12
+[Inc\Dig_IO.h]
+TopLine=1
+Caret=6,4
+[Src\Dig_IO.c]
+TopLine=329
+Caret=38,335
+[Inc\Memory_Map.h]
+TopLine=583
+Caret=15,602
+[Src\AccMeas_func.c]
+TopLine=155
+Caret=6,26
+[Inc\main.h]
+TopLine=79
+Caret=18,98
+[Src\ExternVar.c]
+TopLine=1
+Caret=9,15
+[Src\LIS3DH.c]
+TopLine=28
+Caret=35,77
+[Inc\AccMeas_func.h]
+TopLine=1
+Caret=6,3
+[Src\STNH3MComControl_func.c]
+TopLine=129
+Caret=27,142
+[Src\uart.c]
+TopLine=129
+Caret=4,284

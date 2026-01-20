@@ -1,0 +1,9 @@
+Data		Rilascio
+06/2021:	Rev50: Versione iniziale
+03/2022:	Rev51: corretto bug che portava la scheda a andare in allarme quando si riavviava; migliorata la gestione del Force Fault
+04/2022:	Rev52: La scheda entra in fault solo se c'è un problema di tilt o dell'accelerometro; corretta la routine di avvio se c'è un bug su un banco di EEprom; Aggiunto comando per simulare Fault; risolto bug su tilt che se vettore negativo andava in allarme
+02/2023:	Rev53: Gestione distinta SDT23 e SDT24 per gestione LED e Working Days; Aggiunto Pullup su UartRX per evitare reset continui e malfunzionamenti; aumentato da 18 mesi a 3 anni il tempo di manutenzione 
+03/2023:	Rev54: Impostabile l'attivazione o meno della manutenzione; tasto funziona come prima; gestione tramite DIP1 dell'EV NO o NC; accelerata la commutazione dei relè; corretto errore sulla identificazione asse Hor; corretto problema che la scheda non tornava in allarme con un power fail
+11/2024:	Rev55: Filtraggio aggressivo per evitare vada in fault/alarm per inclinazione
+02/2025:	Rev56: Aggiunto supporto per NRG bus
+05/2025:	Rev57: Supporto per G070, rimosse trap per vedere quando andava in fault per inclinazione, corretta inizializzazione RTC
